@@ -1,0 +1,31 @@
+# Сырые результаты, временные файлы и тяжёлые артефакты (экономия Git и токенов)
+scratch/*
+!scratch/.gitkeep
+!scratch/README.md
+.lab-cache/
+experiments/*/tmp/
+experiments/*/raw/
+*.log
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / JS (если эксперимент на JS/TS)
+node_modules/
+dist/
+build/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
