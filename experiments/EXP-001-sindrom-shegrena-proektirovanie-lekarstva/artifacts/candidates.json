@@ -1,0 +1,57 @@
+{
+  "baseline": {
+    "title": "Текущий стандарт: слезозаместители + пилокарпин/цевимелин + off-label ГКХ/ГК/ритуксимаб",
+    "scores": {"target": 2, "need": 3, "diff": 1, "safe": 5, "feas": 9, "strat": 3, "pos": 9},
+    "gates": {"g1": 0.9, "g2": 0.9, "g3": 0.85}
+  },
+  "C1": {
+    "title": "Me-too анти-BAFF-R (ianalumab-like): деплеция B + блок BAFF-R, SC ежемесячно",
+    "scores": {"target": 8, "need": 4, "diff": 1, "safe": 7, "feas": 7, "strat": 7, "pos": 7},
+    "gates": {"g1": 0.75, "g2": 0.9, "g3": 1.0}
+  },
+  "C2": {
+    "title": "Анти-FcRn (nipocalimab-like): глобальное снижение IgG, IV/SC",
+    "scores": {"target": 6, "need": 3, "diff": 3, "safe": 6, "feas": 7, "strat": 6, "pos": 6},
+    "gates": {"g1": 0.75, "g2": 0.8, "g3": 1.0}
+  },
+  "C3": {
+    "title": "Оральный BTKi (rilzabrutinib-like): системный иммуносупресс, таблетка",
+    "scores": {"target": 7, "need": 4, "diff": 3, "safe": 5, "feas": 8, "strat": 6, "pos": 6},
+    "gates": {"g1": 0.75, "g2": 0.8, "g3": 1.0}
+  },
+  "C4": {
+    "title": "Локальный глан-депо: внутрипротоковый M3-PAM секретагог + локальный TLR9i",
+    "scores": {"target": 5, "need": 8, "diff": 7, "safe": 9, "feas": 6, "strat": 5, "pos": 5},
+    "gates": {"g1": 1.0, "g2": 1.0, "g3": 0.9}
+  },
+  "C5": {
+    "title": "Системный Ro-толерогенный НП: Ro60/Ro52-эпитопы + рапамицин, IV",
+    "scores": {"target": 9, "need": 6, "diff": 9, "safe": 8, "feas": 4, "strat": 8, "pos": 4},
+    "gates": {"g1": 0.9, "g2": 1.0, "g3": 1.0}
+  },
+  "C6": {
+    "title": "ROVALIP-G: внутрипротоковая толерогенная НП (Ro-эпитопы+рапамицин) + локальный M3-PAM",
+    "scores": {"target": 9, "need": 9, "diff": 9, "safe": 9, "feas": 5, "strat": 9, "pos": 5},
+    "gates": {"g1": 1.0, "g2": 1.0, "g3": 1.0}
+  },
+  "C6a": {
+    "title": "Абляция: ROVALIP-G без Ro-эпитопов (пустой НП + M3-PAM)",
+    "scores": {"target": 3, "need": 8, "diff": 6, "safe": 9, "feas": 6, "strat": 5, "pos": 6},
+    "gates": {"g1": 1.0, "g2": 1.0, "g3": 0.9}
+  },
+  "C6b": {
+    "title": "Абляция: ROVALIP-G без M3-PAM (только локальный толерогенный НП)",
+    "scores": {"target": 9, "need": 6, "diff": 9, "safe": 9, "feas": 5, "strat": 9, "pos": 5},
+    "gates": {"g1": 0.9, "g2": 1.0, "g3": 1.0}
+  },
+  "C6c": {
+    "title": "Абляция: ROVALIP-G без рапамицина (эпитопы-only локально + M3-PAM)",
+    "scores": {"target": 6, "need": 9, "diff": 9, "safe": 9, "feas": 6, "strat": 9, "pos": 5},
+    "gates": {"g1": 1.0, "g2": 1.0, "g3": 1.0}
+  },
+  "C6d": {
+    "title": "ROVALIP-G d1: адъювант рапамицин -> дексаметазон-21-пальмитат в НП (мутация по данным абляции)",
+    "scores": {"target": 9, "need": 9, "diff": 9, "safe": 9, "feas": 6, "strat": 9, "pos": 6},
+    "gates": {"g1": 1.0, "g2": 1.0, "g3": 1.0}
+  }
+}
